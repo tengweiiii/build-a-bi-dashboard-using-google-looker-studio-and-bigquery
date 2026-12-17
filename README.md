@@ -99,7 +99,7 @@ Because you specified a **Table name** and selected the **Write if empty** prefe
 6. When the query completes, you can view its results in the **Query results** section.
 
 ### Task 4. Schedule a query in BigQuery
-To keep your dashboard up-to-date, you can schedule queries to run on a recurring basis. Scheduled queries must be written in standard SQL (https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax), which can include Data Definition Language (DDL) (https://cloud.google.com/bigquery/docs/data-definition-language) and Data Manipulation Language (DML) (https://cloud.google.com/bigquery/docs/reference/standard-sql/data-manipulation-language) statements. The query string and destination table can be parameterized, allowing you to organize query results by date and time.
+To keep your dashboard up-to-date, you can schedule queries to run on a recurring basis. Scheduled queries must be written in **standard SQL** (https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax), which can include **Data Definition Language (DDL)** (https://cloud.google.com/bigquery/docs/data-definition-language) and **Data Manipulation Language (DML)** (https://cloud.google.com/bigquery/docs/reference/standard-sql/data-manipulation-language) statements. The query string and destination table can be parameterized, allowing you to organize query results by date and time.
 
 Now you add a query that checks each day for new data. When new trees are planted, you'll get the additional stats updated directly into the **reports.trees** table.
 
